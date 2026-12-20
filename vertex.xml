@@ -24,7 +24,7 @@
   <Category>Tools: HomeAutomation: </Category>
   <WebUI>http://[IP]:[PORT:3000]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/vertex-app/docker-template/master/vertex.xml</TemplateURL>
-  <Icon>https://pic.lswl.in/images/2022/07/10/5ae104f82f39eb4059861393ef24d440.png</Icon>
+  <Icon>https://raw.githubusercontent.com/vertex-app/docker-template/main/images/vertex-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
